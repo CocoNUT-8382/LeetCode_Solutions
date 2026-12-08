@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1572-matrix-diagonal-sum](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1664-ways-to-make-a-fair-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 ## Matrix
 |  |
 | ------- |
@@ -36,4 +37,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1664-ways-to-make-a-fair-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 <!---LeetCode Topics End-->
