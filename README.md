@@ -18,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
