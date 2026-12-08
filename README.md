@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
+| [1480-running-sum-of-1d-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1572-matrix-diagonal-sum](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Matrix
 |  |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0050-powx-n) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
