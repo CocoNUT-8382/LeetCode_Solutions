@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0498-diagonal-traverse](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0724-find-pivot-index](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [1109-corporate-flight-bookings](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
@@ -40,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1664-ways-to-make-a-fair-array](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1664-ways-to-make-a-fair-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
