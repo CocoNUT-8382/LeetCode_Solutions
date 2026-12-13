@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0050-powx-n) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## Recursion
