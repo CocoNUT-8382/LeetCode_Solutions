@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0209-minimum-size-subarray-sum](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0498-diagonal-traverse](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0643-maximum-average-subarray-i](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
@@ -75,4 +76,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0217-contains-duplicate](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/CocoNUT-8382/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
